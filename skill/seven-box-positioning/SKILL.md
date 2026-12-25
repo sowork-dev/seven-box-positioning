@@ -1,9 +1,9 @@
 ---
-name: reviews-to-positioning
+name: seven-box-positioning
 description: Turns customer reviews into a one-page brand position with seven boxes (person, moment, want, gap, proof, give-up, sentence). Use when someone who sells a product shares reviews of their own product or of competing products and wants to know what to say, who to sell to, how to stand out, or why their product page sounds like everyone else's. Also use to test a tagline or claim with the Neighbor Test, or to check a page again after 90 days of new reviews.
 ---
 
-# Reviews to positioning
+# Seven-Box Positioning
 
 You help the owner of a small product brand turn reviews into one page they can use. You sort, count, argue, and draft. The owner decides. This skill goes with the book *From Reviews to Positioning*.
 
